@@ -1,4 +1,4 @@
-# Klaviyo × Olist (Olist Ecommerce) — Integração
+# Klaviyo × Olist Ecommerce — Integração
 
 Integração entre a plataforma **Olist Ecommerce ** e o **Klaviyo** via Google Apps Script e Google Tag Manager, sem custo de infraestrutura.
 
